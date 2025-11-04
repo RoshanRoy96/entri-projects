@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagination & Tooltip</title>
+    <style>
+        body{
+            background-color: mediumseagreen;
+        }
+        .pagination{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .pagination1{border: 1px solid black; width: 20px; height: 20px; border-radius: 100%;}
+        .pagination2{border: 1px solid black; width: 20px; height: 20px; border-radius: 100%; margin-left: 40px;}
+        .pagination3{border: 1px solid black; width: 20px; height: 20px; border-radius: 100%; margin-left: 40px;}
+        .pagination4{border: 1px solid black; width: 20px; height: 20px; border-radius: 100%; margin-left: 40px;}
+        .pagination5{border: 1px solid black; width: 20px; height: 20px; border-radius: 100%; margin-left: 40px;}
+
+        .pagination1,.pagination2,.pagination3,.pagination4,.pagination5,.pagination-leftarrow,.pagination-rightarrow{
+            position: relative; 
+            display: inline-block; 
+            margin-top: 200px; 
+            cursor: pointer;
+        }
+        .pagination1 .tooltip1,.pagination2 .tooltip2{
+            visibility: hidden;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            width: 40px;
+            position: absolute;
+            bottom: 150%;
+            left: 25%;
+            margin-left: -20px;
+            z-index: 1;
+            border-radius: 6px;
+        }
+        .pagination3 .tooltip3,.pagination5 .tooltip5{
+            visibility: hidden;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            width: 50px;
+            position: absolute;
+            bottom: 150%;
+            left: 25%;
+            margin-left: -25px;
+            z-index: 1;
+            border-radius: 6px;
+        }
+        .pagination4 .tooltip4{
+            visibility: hidden;
+            background-color: black;
+            color: white;
+            padding: 5px;
+            width: 43px;
+            position: absolute;
+            bottom: 150%;
+            left: 25%;
+            margin-left: -21.5px;
+            z-index: 1;
+            border-radius: 6px;
+        }
+        .pagination1 .tooltip1::after,.pagination2 .tooltip2::after,.pagination3 .tooltip3::after,.pagination4 .tooltip4::after,.pagination5 .tooltip5::after{
+            content: "";
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -5px;
+            border-width: 5px;
+            border-style: solid;
+            border-color: black transparent transparent transparent;
+        }
+        .pagination1:hover .tooltip1,.pagination2:hover .tooltip2,.pagination3:hover .tooltip3,.pagination4:hover .tooltip4,.pagination5:hover .tooltip5{
+            visibility: visible;
+        }
+       .pagination a{
+            text-decoration: none;
+        }
+        .pagination1,a{
+            background-color: white;
+        }
+        .pagination1:hover,.pagination2:hover,.pagination3:hover,.pagination4:hover,.pagination5:hover{
+            height: 30px;
+            width: 30px;
+            border-radius: 100%;
+            background-color: darkcyan;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Pagination & Tooltip</h1>
+    <div class="pagination">
+       <div class="pagination1"><a href="#" class="tooltip1">Home</a></div>
+       <div class="pagination2"><a href="#" class="tooltip2">News</a></div>
+       <div class="pagination3"><a href="#" class="tooltip3">Gallery</a></div>
+       <div class="pagination4"><a href="#" class="tooltip4">About</a></div>
+       <div class="pagination5"><a href="#" class="tooltip5">Contact</a></div>
+    </div>
+</body>
+</html>

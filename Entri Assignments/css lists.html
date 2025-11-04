@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Lists</title>
+        <style>
+            li{
+                border: 3px solid black;
+            }
+            ul{
+            list-style-image: url("https://www2.atmos.umd.edu/~chepurin/STUFF/bullets/sqpurple.gif");
+            list-style-position: inside;
+            font-size: 25px;
+            }
+            ol{
+                list-style-type: lower-alpha;
+                list-style-position: outside;
+                font-size: 25px;
+                background-image: linear-gradient(red,black); 
+                color: white;
+            }
+            a{
+                text-decoration: none;
+            }
+            a:hover{
+                background-color: aqua;
+            }
+            a:active{
+                background-color: violet;
+            }
+            a:link{
+                color: red;
+            }
+            a:visited{
+                color: green;
+            }
+        </style>
+    </head>
+    <body>
+        
+        <h1>Social Media Platforms</h1>
+        <ul>
+          
+            <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+            <li><a href="https://www.meetup.com/" target="_blank">Meetup</a></li>
+            <li><a href="https://www.whatsapp.com/" target="_blank">Whatsapp</a></li>
+           
+        </ul>
+        <h1>Web Development Skills</h1>
+        <ol>
+           
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+        </ol>
+        
+    </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Form</title>
+    <style>
+       *{
+        box-sizing: border-box;
+       }
+       h1{
+        text-align: center;
+       }
+       #fname,#lname,#email,#contact,#dob,#state,#subject{
+        width: 75%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid black;
+       }
+       #subject{
+        resize: vertical;
+       }
+       label{
+        padding: 10px;
+        display: inline-block;
+       }
+       input[type=submit]{
+        background-color: darkcyan;
+        color: white;
+        border-radius: 5px;
+        padding: 10px;
+        cursor: pointer;
+        margin-left: 250px;
+       }
+       input[type=submit]:hover{
+        background-color: cadetblue;
+       }
+       .container{
+        background-color: lightsteelblue; 
+        }
+       .user-details,.input-field{
+        margin-left: 250px;
+       }
+       @media screen and (max-width: 600px){
+        .user-details,.input-field,input[type=submit]
+        {
+            width:100%;
+            margin-top:0;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Responsive Form</h1>
+        <form>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="fname">First Name</label>
+                </div>
+                <div class="input-field">
+                    <input type="text" name="fname" id="fname" placeholder="Enter your first name">
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="lname">Last Name</label>
+                </div>
+                <div class="input-field">
+                    <input type="text" name="lname" id="lname" placeholder="Enter your last name">
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="email">Email</label>
+                </div>
+                <div class="input-field">
+                    <input type="email" name="email" id="email" placeholder="Enter your Email">
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="contact">Contact Number</label>
+                </div>
+                <div class="input-field">
+                    <input type="phonenumber" name="contact" id="contact" placeholder="Enter your contact number">
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="dob">Date of Birth</label>
+                </div>
+                <div class="input-field">
+                    <input type="date" name="dob" id="dob">
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="state">State</label>
+                </div>
+                <div class="input-field">
+                    <select name="state" id="state">
+                        <option value="select">-Select-</option>
+                        <option value="kerala">Kerala</option>
+                        <option value="tamilnadu">Tamil Nadu</option>
+                        <option value="karnataka">Karnataka</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="gender">Gender</label>
+                </div>
+                <div class="input-field">
+                    <input type="radio" name="gender" id="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" id="female">
+                    <label for="female">Female</label>
+                    <input type="radio" name="gender" id="other">
+                    <label for="other">Other</label>
+                </div>
+            </div>
+            <div class="form-container">
+                <div class="user-details">
+                    <label for="subject">Subject</label>
+                </div>
+                <div class="input-field">
+                    <textarea name="subject" id="subject" placeholder="Enter something....." cols="60" rows="8"></textarea>
+                </div>
+            </div>
+            <div class="form-container">
+                <input type="submit" value="Submit">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

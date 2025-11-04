@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Combinators</title>
+        <style>
+            #container h1{
+                color: darkslategrey;
+                text-decoration: underline;
+            }
+            #container > p{
+                text-indent: 30px;
+                background-color: black;
+                color:white;
+            }
+            .list li{
+                color: dodgerblue;
+            }
+            .list > li{
+                color: firebrick;
+            }
+            #container1 > h2{
+                color: red;
+            }
+            #container1 ul li{
+                list-style-type: none;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            .list1 > p{
+                background-color:grey;
+                color: white;
+                font-size: 18px;
+            }
+            #container2 h2{
+                color: blue;
+            }
+            #container2 .list2 li{
+                list-style-type: circle;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            .list2 > p{
+                color: green;
+                font-size: 16px;
+            }
+            section > span{
+                color:darkcyan;
+                font-weight: bold;
+            }
+            section ul li{
+                list-style-type:decimal;
+                color: darkmagenta;
+            }
+        </style>
+    </head>
+    <body>
+    <div id="container">
+       <h1>Building Management System</h1>
+       <p>A Building Management System (BMS) or Building Automation and Control System (BACS) is a system that manages and monitors all building systems, including the electrical system, HVAC system, renewable energy production, and electricity and gas meters.More recently, integrated building management systems (iBMS) have emerged. Like a BMS, they centralise all building systems, but extend this integration to the entire building environment. Therefore, they also include access control, video surveillance and fire prevention systems, among others.Classifications of building management systems are:</p>
+       <ol class="list">
+        <li>WSN Communication Protocols</li>
+        <li>Hardware(HVAC)</li>
+        <li>Classical Control Techniques
+        <ul>
+            <li>Analogue Control(Thermostat)</li>
+            <li>Microprocessor Direct Digital Control</li>
+        </ul>
+        </li>
+        <li>Artificial Intelligence
+        <ul>
+            <li>Intelligent BEMS</li>
+            <li>Ambient Intelligence</li>
+        </ul>
+        </li>
+       </ol>
+
+    <div id="container1">
+       <h2>Examples of automated building management:</h2>
+       <ul class="list1">
+        <li>HVAC</li>
+        <p> HVAC settings can be automatically adjusted to save energy and provide maximum comfort.</p>
+        <li>Lighting</li>
+        <p> An automation system manages the building’s lighting based on occupancy and daily sunlight hours.</p>
+        <li>Air purification</li>
+        <p>The system controls ventilation based on measurements, which is more efficient than human control.</p>
+       </ul>
+    </div>
+    <div id="container2">
+       <h2>Benefits of using BMS</h2>
+       <ul class="list2">
+        <li>Energy savings</li>
+        <p>A building without a building management system uses 10-30% more energy than a similar building with a BMS</p>
+        <li>Improved comfort </li>
+        <p>Building management automation allows better control of room temperature and other air quality indicators in real time.</p>
+        <li>Facility management</li>
+        <p>Centralising all information allows assets to be better managed and monitored, which reduces <span>reactive maintenance</span></p>
+        <li>Environmental impact</li>
+        <p>Smart buildings are more sustainable and more efficient than conventional buildings. This reduces your company’s environmental impact</p>
+       </ul>
+       <section>
+        <span>The technical aspects of building management include:</span>
+        <ul>
+            <li>Fire alarm systems</li>
+            <li>Electronics</li>
+            <li>Lifts</li>
+            <li>Heating</li>
+            <li>HVAC's</li>
+            <li>IoT sensors</li>
+            <li>Motion sensors and security</li>
+            <li>Other machinery and equipment</li>
+        </ul>
+       </section>
+    </div>
+    </div>
+    </body>
+</html>

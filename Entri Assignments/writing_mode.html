@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Text Effects</title>
+        <style>
+            p{
+                writing-mode: horizontal-tb;
+            }
+            .rl{
+                writing-mode:vertical-rl;
+                border: 1px solid black;
+                font-weight: bold;
+            }
+            @font-face{
+                font-family: 'Woof';
+                src: url(/fonts/Fragola\ W00\ Regular.woff);
+            }
+            @font-face{
+                font-family: 'Anton';
+                src: url(/fonts/Anton-Regular.ttf);
+            }
+            .font{
+                font-family: 'Anton';
+                font-style: italic;
+            }
+            #font{
+                font-family: 'Woof';
+                font-size: 25px;
+                font-weight: 600;
+                letter-spacing: 3px;
+                font-style: italic;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>CSS Text Effects</h1>
+        <h2>writing-mode</h2>
+        <h3>1. writing-mode: horizontal-tb;</h3>
+        <p>The CSS writing-mode property specifies whether lines of text are laid out horizontally or vertically.</p>
+        <h3>2. writing-mode: vertical-rl;</h3>
+        <p>The CSS writing-mode property specifies whether lines of text are laid out <span class="rl">horizontally or vertically.</span></p><br><br>
+        <h1 class="font">CSS Fonts</h1>
+        <p id="font">Web fonts allow Web designers to use fonts that are not installed on the user's computer.</p>
+    </body>
+</html>

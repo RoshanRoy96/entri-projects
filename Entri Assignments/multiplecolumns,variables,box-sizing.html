@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Advanced</title>
+    <style>
+        :root{
+            --bgcolor: bisque;
+            --textcolor: red;
+            --textcolor1: blue; 
+        }
+        .multiple-columns{
+            column-count: 3;
+            column-gap: 50px;
+            column-rule-style: solid;
+            column-rule-width: 3px;
+            column-rule-color: red;
+            column-width: 400px;
+        }
+        h2{
+            column-span: all;
+        }
+        p{
+            margin: 0;
+            text-align: justify;
+        }
+        body{
+            background-color: var(--bgcolor);
+        }
+        .var-heading{
+            color: var(--textcolor);
+        }
+        .var-para{
+            color: var(--textcolor1);
+        }
+        .box1{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+        }
+        .box2{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        #box1{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            box-sizing: border-box;
+        }
+        #box2{
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            box-sizing: border-box;
+            margin-top: 20px;
+        }
+        .without{
+            float: left;
+        }
+        .with{
+            float: left;
+            margin-left: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Multiple Columns</h1>
+    <div class="multiple-columns">
+        <h2>Multiple Columns: column-count; column-width; column-rule-style; column-rule-width; column-rule-color; column-width; column-span;</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic, consequuntur optio. Laudantium eaque maxime quo natus aliquam voluptates vel modi magnam voluptatibus ducimus, iste, obcaecati mollitia tenetur sunt numquam aperiam provident debitis! Dolor repellendus sapiente ab placeat impedit, odit tenetur! Est sunt dolore assumenda veritatis facilis earum maxime nesciunt totam non. Laborum nam cupiditate aperiam ullam, reprehenderit atque. Facere minus obcaecati, reprehenderit saepe itaque deleniti illo voluptas neque! Magnam vero consequatur rerum eius voluptatum quia quas reiciendis corporis laudantium reprehenderit, quod voluptas ipsa provident, ut autem sunt facere libero quaerat, necessitatibus natus accusamus. Fuga minus facilis perspiciatis officia quae nisi aut pariatur reiciendis porro voluptatum beatae maxime doloremque, repudiandae corporis, amet vero consequuntur dolorum eveniet error voluptatem similique aliquid asperiores sunt! Consequatur minima obcaecati non assumenda eligendi. Voluptatem, fugiat magni tempore enim rerum unde ut consectetur eos. Consectetur nesciunt veritatis obcaecati mollitia placeat eaque porro est tempora amet saepe assumenda laborum culpa laboriosam exercitationem, hic maiores aliquam, iste deleniti necessitatibus nulla! Libero laboriosam pariatur magnam aut unde voluptate accusantium odit illum sapiente? Incidunt suscipit expedita quo at sint recusandae, consectetur repudiandae dolor eveniet natus. Vel sunt ipsa saepe incidunt alias, ducimus velit delectus rerum fugit nemo quae eius suscipit! Totam!</p>
+    </div>
+    <h1 class="var-heading">CSS Variables</h1>
+    <p class="var-para">The var() function is used to insert the value of a CSS variable.First of all: CSS variables can have a global or local scope.Global variables can be accessed/used through the entire document, while local variables can be used only inside the selector where it is declaredTo create a variable with global scope, declare it inside the :root selector. The :root selector matches the document's root element.To create a variable with local scope, declare it inside the selector that is going to use it.</p>
+    <h1>CSS Box Sizing</h1>
+    <div class="without">
+        <h2>Without box-sizing property</h2>
+        <div class="box1">Box 1</div>
+        <div class="box2">Box 2: having same width & height as above div.</div>
+    </div>
+    <div class="with">
+        <h2>With box-sizing property</h2>
+        <div id="box1">Box 1</div>
+        <div id="box2">Box 2: having same width & height as above div</div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Grid</title>
+        <style>
+            .container{
+                width:500px;
+                margin: auto;
+                text-align: center;
+                color:aliceblue;
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(4, 1fr);
+                grid-gap: 10px;
+                height: 500px;
+            }
+            .content1{
+                background-color: pink;
+                border: 3px solid black;
+                grid-column-start: 1;
+                grid-column-end: 4;
+            }
+            .content2{
+                background-color: crimson;
+                grid-row-start: 2;
+                grid-row-end: 4;
+                border: 3px solid black;
+            }
+            .content3{
+                background-color: magenta;
+                border: 3px solid black;
+            }
+            .content4{
+                background-color: lime;
+                border: 3px solid black;
+            }
+            .content5{
+                background-color: blueviolet;
+                border: 3px solid black;
+            }
+            .content6{
+                background-color: tomato;
+                border: 3px solid black;
+            }
+            .content7{
+                background-color: lightslategray;
+                border: 3px solid black;
+                grid-column-start: 1;
+                grid-column-end: 4;
+            }
+         
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="content1">Content 1</div>
+            <div class="content2">Content 2</div>
+            <div class="content3">Content 3</div>
+            <div class="content4">Content 4</div>
+            <div class="content5">Content 5</div>
+            <div class="content6">Content 6</div>
+            <div class="content7">Content 7</div>
+        </div>
+    </body>
+</html>

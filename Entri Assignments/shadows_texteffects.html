@@ -1,0 +1,80 @@
+<!DOCTYPE html><html>
+    <head>
+        <title>Shadows & Text effects</title>
+        <style>
+            .h1{
+                text-shadow: 2px 2px 5px red,0px -2px 5px black;
+                text-align: center;
+                text-decoration: underline;
+            }
+            div{
+                height: 100px;
+                width: 200px;
+                border: 1px solid black;
+                text-align: center;
+                padding-top: 30px;
+                margin: auto;
+                box-shadow: 5px 5px 10px grey;
+            }
+            .text{
+                width: 200px;
+                border: 1px solid black;
+                white-space: nowrap;
+            }
+            .clip{
+                width: 200px;
+                border: 1px solid black;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: clip;
+            }
+            .ellipsis{
+                width: 200px;
+                border: 1px solid black;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            p{
+                width: 100px;
+                border: 1px solid black;  
+            }
+            .wrap{
+                width: 100px;
+                border: 1px solid black;
+                word-wrap: break-word;
+            }
+            .keep-all{
+                width: 100px;
+                border: 1px solid black;
+                word-break: keep-all;
+            }
+            .break-all{
+                width: 100px;
+                border: 1px solid black;
+                word-break: break-all;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="h1">CSS Shadows</h1>
+        <div>Example for box-shadow</div>
+        <h1>CSS Text Effects</h1>
+        <h2>1.text-overflow</h2>
+        <p class="text">The CSS text-overflow property specifies how overflowed content that is not displayed should be signaled to the user.</p>
+        <h3>a. text-overflow: clip;</h3>
+        <p class="clip">The CSS text-overflow property specifies how overflowed content that is not displayed should be signaled to the user.</p>
+        <h3>b. text-overflow: ellipses;</h3>
+        <p class="ellipsis">The CSS text-overflow property specifies how overflowed content that is not displayed should be signaled to the user.</p>
+        <h2>2.word-wrap</h2>
+        <h3>Without using word-wrap:</h3>
+        <p>The CSS word-wrap property allows longwordstobeabletobebrokenandwrapontothenextline</p>
+        <h3>Using word-wrap: break-word:</h3>
+        <p class="wrap">The CSS word-wrap property allows longwordstobeabletobebrokenandwrapontothenextline</p>
+        <h2>3.word-break</h2>
+        <h3>a. word-break: keep-all:</h3>
+        <p class="keep-all">The property-word-break: keep-all-will-break-lines-at-hyphens.</p>
+        <h3>b. word-break: break-all:</h3>
+        <p class="break-all"> The property word-break: break-all will break the lines at any character</p>
+    </body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pseudo-class & Pseudo-elements</title>
+        <style>
+            #pseudo p:first-child{
+                color: red;
+            }
+            #pseudo p:last-child{
+                color: green;
+            }
+            #pseudo p:nth-child(2){
+                color: blue;
+            }
+            #pseudo p:nth-last-child(4){
+                color:brown;
+            }
+            #pseudo p:nth-of-type(4){
+                color:cadetblue;
+            }
+            #pseudo p:nth-last-of-type(2){
+                color:darkorange;
+            }
+            ul li:only-child{
+                    color: darkmagenta;
+            }
+            #pseudo1 p:only-of-type{
+                color: darkslategrey;
+            }
+            #pseudo2 p:first-of-type{
+                color: darkgoldenrod;
+            }
+            #pseudo2 p:last-of-type{
+                color:deepskyblue;
+            }
+            #empty p:empty{
+                border: 3px solid red;
+            }
+            #not p:not(.test){
+                color:deeppink;
+            }
+            #lang q:lang(no){
+                quotes: "~""~";
+                color: red;
+                font-weight: bold;
+            }
+            #lang p:lang(en){
+                color:yellowgreen;
+            }
+            .list li{
+               float: left;
+               list-style-type: none;
+            }
+            .list a{
+                display: block;
+                text-decoration: none;
+                padding: 8px;
+            }
+            .list a:hover{
+                background: black;
+                color: white;
+            }
+            .list a:active{
+                background-color: violet;
+            }
+            .list a:link{
+                color: red;
+            }
+            .list a:visited{
+                color: green;
+            }
+            .target ul a{
+                text-decoration: none;
+            }
+            .target p:target{
+                background-color: aqua;
+            }
+            #form input:focus{
+                border: 3px solid red;
+            }
+            #form input[type="checkbox"]:checked+label{
+                color: blue;
+            }
+            #form input:disabled{
+                background-color: lightgrey;
+            }
+            #form button:enabled{
+                background-color: chartreuse;
+            }
+            #form input:required{
+                background-color: lightpink;
+            }
+            #form #dob:optional{
+                background-color: lightcyan;
+            }
+            #form input:in-range{
+                background-color: darksalmon;
+            }
+            #form input:out-of-range{
+                background-color: red;
+            }
+            #form #contact:read-only{
+                background-color: darkkhaki;
+            }
+            #form textarea:read-write{
+                border: 2px solid green;
+            }
+            #form input[type="email"]:valid{
+                background-color: darkorange;
+            }
+            #form input[type="email"]:invalid{
+                background-color: crimson;
+            }
+            :root{
+                background-color: antiquewhite;
+                --maincolor: darkred;
+            }
+            .firstline::first-line{
+                color: blue;
+                font-style: italic;
+                font-size: 18px;
+                font-variant: small-caps;
+                line-height: 30px;
+            }
+            .firstletter::first-letter{
+                color: red;
+                font-style: bold;
+                font-size: 30px;
+                text-transform: capitalize;
+            }
+            .before:hover::before{
+                content: "::before";
+                font-weight: bold;
+                font-size:18px;
+                color: blueviolet;
+            }
+            .after::after{
+                content:" a paragraph";
+                font-weight: bold;
+                text-decoration: 2px underline red;
+            }
+            .selection::selection{
+                color: yellow;
+                background-color: red;
+            }
+            ol li::marker{
+                color: green;
+                font-size:25px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h1>Pseudo-Class Selectors</h1>
+        <h3>:first-child, :last-child, :nth-child(), :nth-last-child(), :nth-of-type(), :nth-last-of-type()</h3>
+        <div id="pseudo">
+           <p>:first-child matches an element that is the first of it's siblings.</p>
+           <p>:nth-child uses An+B notation to select elements from a list of sibling elements.</p>
+           <p>:nth-last-child uses An+B notation to select elements from a list of sibling elements,counting backwards from the end of the list.</p>
+           <p>:nth-of-type uses An+B notation to select elements from a list of sibling elements that match a certain type from a list of sibling elements.</p>
+           <p>:nth-last-of-type uses An+B notation to select elements from a list of sibling elements that match a certain type from a list of sibling elements counting backwards from the end of the list.</p>
+           <p>:last-child matches an element that is the last of its siblings</p>
+        </div>
+        <h3>:only-child</h3>
+        <ul>
+            <li>:only-child matches an element that has no siblings.</li>
+        </ul>
+        <h3>:only-of-type</h3>
+        <div id="pseudo1">
+        <p>:only-of-type matches an element that has no siblings of the chosen type selector.</p>
+        </div>
+        <div id="pseudo2">
+        <h3>:first-of-type & last-of-type</h3>
+        <p>:first-of-type matches an element that is the first of its siblings, and also matches a certain type selector.</p>
+        <p>:last-of-type matches an element that is the last of its siblings, and also matches a certain type selector</p>
+        </div>
+        <div id="empty">
+        <h3>:empty</h3>
+        <p>:empty represents an element with no children other than white-space characters.</p>
+        <p></p>
+        <p> </p>
+        </div>
+        <div id="not">
+        <h3>:not()</h3>
+        <p>The :not() CSS pseudo-class represents elements that do not match a list of selectors.</p>
+        <p class="test">Since it prevents specific items from being selected, it is known as the negation pseudo-class.</p>
+        </div>
+        <div id="lang">
+            <h3>:lang()</h3>
+            <p><q lang="no">:lang()</q> selects an element based on its content language.</p>
+            <p lang="en">The lang attribute value is most often a two-letter language code, like lang="fr" (for French), or two language codes combined, like lang="fr-ca" (for Canadian French).</p>
+        </div>
+        
+        <h3>:link, :hover, :visited, :active</h3>
+        <ul class="list">
+            <li><a href="#home" target="_blank">Home</a></li>
+            <li><a href="https://www.news24.com/" target="_blank">News</a></li>
+            <li><a href="#contact" target="_blank">Contact Us</a></li>
+            <li><a href="https://www.searchenginejournal.com/about-us-page-examples/250967/" target="_blank">About Us</a></li><br>
+        </ul>
+        <div class="target">
+        <h3>:target</h3>
+        <ul id="list1">
+            <li><a href="#pseudoclass">What is Pseudo Classes in CSS?</a></li>
+            <li><a href="#target">What is target pseudo class in CSS?</a></li>
+        </ul>
+        <p id="pseudoclass">CSS pseudo-classes are used to add styles to selectors, but only when those selectors meet certain conditions. A pseudo class is expressed by adding a colon (:) after a selector in CSS, followed by a pseudo-class such as "hover", "focus", or "active".</p>
+        <p id="target">The pseudo-class :target is used to style the target element of a URL containing a fragment identifier.</p>
+        </div>
+        <h3>:focus, :checked, :enabled, :disabled, :required, :optional, :in-range, :out-of-range, :read-only, :read-write, :valid, :invalid</h3>
+        <div id="form">
+        <form>
+           <label for>First Name*:</label>
+           <input type="text" required><br><br>
+           <label for="lname">Last Name:</label>
+           <input type="text" disabled name="lname"><br><br>
+           <label for="age">Age(optional):</label>
+           <input type="number"  min="10" max="50" name="age" id="age"><br><br>
+           <label>Date of Birth(optional):</label>
+           <input type="date" optional name="dob" id="dob"><br><br>
+           <label for="contact">Contact Number:</label>
+           <input type="phonenumber" readonly id="contact"><br><br>
+           <label for="email">E-mail:</label>
+           <input type="email" required name="email"><br><br>
+           <label for="hobbies">Hobbies:</label>
+           <input type="checkbox" name="hobbies">
+           <label for="sports">Sports</label>
+           <input type="checkbox" name="hobbies">
+           <label for="music">Music</label>
+           <input type="checkbox" name="hobbies">
+           <label for="Travel">Travel</label>
+           <input type="checkbox" name="hobbies">
+           <label for="reading">Reading</label><br><br>
+           <label for="gender">Gender:</label>
+           <input type="radio" name="gender">
+           <label for="male">Male</label>
+           <input type="radio" name="gender">
+           <label for="female">Female</label>
+           <input type="radio" name="gender">
+           <label for="other">Other</label><br><br>
+           <label for="state">State:</label>
+           <select name="state">
+            <option value="select">Select</option>
+            <option value="kerala">Kerala</option>
+            <option value="karnataka">Karnataka</option>
+            <option value="tamilnadu">TamilNadu</option>
+           </select><br><br>
+           <label for="address">Address:</label><br>
+           <textarea name="address" cols="20" rows="5" readwrite></textarea><br><br>
+           <button>Submit</button>
+        </form>
+        </div>
+        <h3>:root</h3>
+        <p>The :root pseudo-class represents an element that is the root of the document. In HTML, this is always the HTML element</p>
+        <p>First a background color is applied to the entire web page using :root pseudo-class selector.</p>
+        <p style="color:var(--maincolor);">A color is stored in a variable and applied it to particular 'p' tag.</p>
+        <h1>Pseudo-Element Selectors</h1>
+        <p>A CSS pseudo-element is a keyword added to a selector that lets you style a specific part of the selected elements.</p>
+        <h3>::first-line</h3>
+        <p class="firstline">::first-line is a pseudo-element used to select the first formatted line in a block-level element (such as a paragraph). As with all pseudo-elements, it does not match any real HTML element.The ::first-line pseudo-element is used to add a special style to the first line of a text.</p>
+        <h3>::first-letter</h3>
+        <p class="firstletter">the ::first-letter pseudo-element represents the first letter of an element, if it is not preceded by any other content (such as images or inline tables) on its line</p>
+        <h3>::before</h3>
+        <p class="before"> selector could be used to add text before a link.</p>
+        <h3>::after</h3>
+        <p class="after"> ::after selector could be used to add text after.</p>
+        <h3>::selection</h3>
+        <p class="selection">The ::selection CSS pseudo-element applies styles to the part of a document that has been highlighted by the user (such as clicking and dragging the mouse across text).</p>
+        <h3>::marker</h3>
+        <p>The ::marker CSS pseudo-element selects the marker box of a list item, which typically contains a bullet or number.</p>
+        <p>Following are the different CSS pseudo elements:</p>
+        <ol>
+            <li>::first-letter</li>
+            <li>::first-line</li>
+            <li>::before</li>
+            <li>::after</li>
+            <li>::marker</li>
+            <li>::selection</li>
+        </ol>
+    </body>
+</html>

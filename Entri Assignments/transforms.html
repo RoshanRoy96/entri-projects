@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Fonts & Transforms</title>
+        <style>
+            .container{
+                width: 150px;
+                height: 200px;
+                background-color: gray;
+                float: left;
+            }
+            .translate{
+                width: 50px;
+                height: 50px;
+                background-color: red;
+            }
+            .container1{
+                width: 150px;
+                height: 200px;
+                background-color: gray;
+                margin-left: 100px;
+                float: left;
+            }
+            .translated{
+                width: 50px;
+                height: 50px;
+                background-color: red;
+                transform: translate(30px,70px);
+            }
+            .h2{
+                clear: both;
+                padding-top: 50px;
+            }
+            .rotate{
+                width: 100px;
+                height: 100px;
+                background-color: blue;
+                float: left;
+            }
+            .rotated{
+                width: 100px;
+                height: 100px;
+                background-color: blue;
+                float: left;
+                margin-left: 100px;
+                transform: rotate(45deg);
+            }
+            .scale{
+                clear: both;
+                padding-top: 50px;
+            }
+            #scale{
+                width: 100px;
+                height: 100px;
+                background-color: green;
+                float: left;
+            }
+            .scaleXY{
+                width: 100px;
+                height: 100px;
+                background-color: green;
+                float: left;
+                margin-left: 100px;
+                text-align: center;
+                display: grid;
+                align-items: center;
+                color: white;
+                font-size: 15px;
+                transform: scale(2,2);
+                margin-top: 30px;
+            }
+            .scaleX{
+                width: 100px;
+                height: 100px;
+                background-color: green;
+                float: left;
+                margin-left: 200px;
+                display: grid;
+                align-items: center;
+                text-align:center;
+                font-size: 15px;
+                color: white;
+                transform: scaleX(2);
+            }
+            .scaleY{
+                width: 100px;
+                height: 100px;
+                background-color: green;
+                float: left;
+                margin-left: 150px;
+                display: grid;
+                align-items: center;
+                text-align:center;
+                font-size: 20px;
+                color: white;
+                transform: scaleY(1.5);
+                margin-top: 30px;
+            }
+            .skew{
+                clear: both;
+                padding-top: 90px;
+            }
+            #skew{
+                width: 100px;
+                height: 100px;
+                background-color: yellow;
+                float: left;
+            }
+            .skewXY{
+                width: 100px;
+                height: 100px;
+                background-color: yellow;
+                float: left;
+                margin-left: 150px;
+                display: grid;
+                align-items: center;
+                text-align: center;
+                font-size: 20px;
+                transform: skew(30deg,20deg);
+                margin-top: 15px;
+            }
+            .skewX{
+                width: 100px;
+                height: 100px;
+                background-color: yellow;
+                float: left;
+                margin-left: 150px;
+                display: grid;
+                align-items: center;
+                text-align: center;
+                font-size: 20px;
+                transform: skewX(20deg);
+                margin-top: 15px;
+            }
+            .skewY{
+                width: 100px;
+                height: 100px;
+                background-color: yellow;
+                float: left;
+                margin-left: 150px;
+                display: grid;
+                align-items: center;
+                text-align: center;
+                font-size: 20px;
+                transform: skewY(20deg);
+                margin-top: 15px;
+            }
+            .matrix1{
+                clear: both;
+                padding-top: 50px;
+            }
+            .matrix{
+                width: 100px;
+                height: 100px;
+                background-color: blueviolet;
+                float: left
+            }
+            #matrix{
+                width: 100px;
+                height: 100px;
+                background-color: blueviolet;
+                float: left;
+                margin-left: 150px;
+                display: grid;
+                align-items: center;
+                text-align: center;
+                font-size: 20px;
+                color: white;
+                transform: matrix(2,1,1,2,50,100);
+            }
+        </style>
+    </head>
+    <body>
+        
+        <h1>CSS Transform</h1>
+        <h2>1. translate()</h2><br><br>
+        <div class="container">
+            <div class="translate"></div>
+        </div>
+        <div class="container1">
+            <div class="translated"></div>
+        </div>
+        <h2 class="h2">2. rotate()</h2><br><br>
+        <div class="rotate"></div>
+        <div class="rotated"></div>
+        <h2 class="scale">3. scale()</h2><br><br><br>
+        <div id="scale"></div>
+        <div class="scaleXY">scale()</div>
+        <div class="scaleX">scaleX()</div>
+        <div class="scaleY">scaleY()</div>
+        <h2 class="skew">4. skew()</h2><br><br>
+        <div id="skew"></div>
+        <div class="skewXY">skew()</div>
+        <div class="skewX">skewX()</div>
+        <div class="skewY">skewY()</div>
+        <h2 class="matrix1">5. matrix()</h2><br><br>
+        <div class="matrix"></div>
+        <div id="matrix">matrix()</div>
+    </body>
+</html>

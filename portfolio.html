@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar-brand {
+            font-weight: bolder;
+            font-size: 40px;
+            margin-left: 15px;
+        }
+        .nav-link:hover {
+            color: #54b4d3 !important;
+        }
+        .container-fluid{
+            background-color: black;
+        }
+        .icons-1{
+            margin-top: 200px;
+            position: fixed;
+            cursor: pointer;
+        }
+        .git:hover, .bi-facebook:hover, .bi-instagram:hover, .bi-twitter:hover, .bi-linkedin:hover{
+            font-size: 30px !important;
+            color: #54b4d3 !important;
+        }
+        .col-9{
+            margin-top: 100px;
+            margin-left: 250px;
+        }
+        .name{
+            font-size: 80px !important;
+        }
+        .col-9 h2{
+            font-size: 55px;
+        }
+        .col-9 h4{
+            font-size: 35px;
+        }
+        .resume{
+            margin-left: 15px;
+        }
+        /*#about .icons-2{
+            margin-top: 200px;
+        }*/
+        /*.icons-3{
+            margin-top: 250px;
+        }*/
+        .code{
+            margin-left: 40px;
+        }
+        .code-2{
+            margin-left: 40px;
+        }
+        .git-1{
+            margin-left: 110px;
+        }
+        .arrow{
+            margin-left: 15px;
+        }
+        .card{
+            background-color: rgba(128,128,128,0.3) !important;
+        }
+        /*#project .row>*{
+            margin-top: 20px !important;
+        }*/
+        .card-1:hover, .card-2:hover, .card-3:hover, .card-4:hover, .card-5:hover, .card-6:hover{
+            box-shadow: -6px 6px 0 0 #54b4d3;
+        }
+        .folder:hover, .git-1:hover, .arrow:hover{
+            color: #54b4d3 !important;
+        }
+        .contact{
+            font-size: 65px;
+            font-weight: 700;
+        }
+        .form-control{
+            background-color: lightsteelblue;
+        }
+        .col-3 img{
+            margin-top: 200px;
+        }
+        /*.icons-5{
+            margin-top: 200px;
+        }*/
+    </style>
+</head>
+
+<body style="background-color: black; padding-top:100px;">
+
+
+    <!--Navbar-->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand text-info" href="#">ROSHAN ROY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item me-4">
+                        <a class="nav-link text-white fs-6" href="#about"><span class="text-info">01.</span> About</a>
+                    </li>
+                    <li class="nav-item me-4">
+                        <a class="nav-link text-white fs-6" href="#experience"><span class="text-info">02.</span> Experience</a>
+                    </li>
+                    <li class="nav-item me-4">
+                        <a class="nav-link text-white fs-6" href="#project"><span class="text-info">03.</span> Work</a>
+                    </li>
+                    <li class="nav-item me-5">
+                        <a class="nav-link text-white fs-6" href="#contact"><span class="text-info">04.</span> Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--First Page Content-->
+
+    <div class="container">
+       <div class="row">
+        <div class="col-3 icons-1">
+            <i class="git bi bi-github text-white fs-3"></i><br><br>
+            <i class="bi bi-facebook text-white fs-3"></i><br><br>
+            <i class="bi bi-instagram text-white fs-3"></i><br><br>
+            <i class="bi bi-twitter text-white fs-3"></i><br><br>
+            <i class="bi bi-linkedin text-white fs-3"></i>
+        </div>
+        <div class="col-9">
+            <h4 class="text-info">Hi, my name is</h4>
+            <h1 class="name text-white">Roshan Roy.</h1>
+            <h2 class="text-white-50">I'm a Fullstack Web Developer.</h2>
+            <p class="text-white-50 fs-5">A passionate Fullstack Developer with a deep understanding of technologies. With a proven track record of building full-stack projects, I'm always eager to tackle new challenges and continue my journey of growth and self discovery.</p><br>
+            <button type="button" class="btn btn-lg btn-outline-info">Checkout my GitHub</button>
+            <button type="button" class="btn btn-lg btn-outline-info resume">Resume</button>
+        </div>
+       </div>
+    </div><br><br><br><br><br>
+
+
+    <!--About Section-->
+
+    <div class="container" data-aos="fade-down" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-delay="800" id="about">
+        <div class="row">
+            <div class="col-3 icons-2">
+                <div class="col-3-content">
+                    <!--<i class="git bi bi-github text-white fs-3"></i><br><br>
+                    <i class="bi bi-facebook text-white fs-3"></i><br><br>
+                    <i class="bi bi-instagram text-white fs-3"></i><br><br>
+                    <i class="bi bi-twitter text-white fs-3"></i><br><br>
+                    <i class="bi bi-linkedin text-white fs-3"></i>-->
+                </div>
+            </div>
+            <div class="col-6">
+                <h1 class="text-white pt-5"><span class="fs-3 text-info">01.</span> About Me</h1><br><br>
+                <p class="first-para text-white-50 fs-5">Hello! My name is <span class="text-info">Roshan</span>. I'm hailing from Kottayam, Kerala. I shifted my career from an Electrical Diploma Engineer.My story wasn't a successfull one in the begining. I had gone through a lots of hardships and failures throughout my journey. But I was not ready to giveup and also not ready to choose the path taken by all. Whatever the situations may be I always wanted to persue my dreams. This single thought take me to this path.</p>
+                <p class="text-white-50 fs-5">As a Fullstack Developer, I have a strong passion for learning new technologies and staying up-to-date with the latest trends in industry. I enjoy conducting research on new tools and techniques to improve my skill set, and I am not afraid to dive into unfamiliar territories.</p>
+                <p class="text-white-50 fs-5">Below is a quick overview of my main technical skill sets.</p>
+                <br>
+                <div class="progress">
+                    <div class="progress-bar progress-bar-striped bg-primary progress-bar-animated" style="width: 95%"></div>
+                </div>
+                <p class="text-white-50 fw-bold">HTML5, CSS3, Bootstrap5</p>
+                <div class="progress">
+                    <div class="progress-bar progress-bar-striped bg-primary progress-bar-animated" style="width: 80%"></div>
+                </div>
+                <p class="text-white-50 fw-bold">JavaScript</p>
+                <div class="progress">
+                    <div class="progress-bar progress-bar-striped bg-primary progress-bar-animated" style="width: 70%"></div>
+                </div>
+                <p class="text-white-50 fw-bold">ReactJS</p>
+                <div class="progress">
+                    <div class="progress-bar progress-bar-striped bg-primary progress-bar-animated" style="width: 60%"></div>
+                </div>
+                <p class="text-white-50 fw-bold">NodeJS</p>
+            </div>
+            <div class="col-3">
+                <img class="roshan ms-5 rounded img-responsive" src="/Images/PP SIZE.jpg" height="300px">
+               
+            </div>
+        </div>
+    </div><br><br><br>
+
+    <!--Experience Section-->
+
+    <div class="container" data-aos="fade-down" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-delay="1000" id="experience">
+        <div class="row">
+            <div class="col-3 icons-3">
+                <!--<i class="git bi bi-github text-white fs-3"></i><br><br>
+                <i class="bi bi-facebook text-white fs-3"></i><br><br>
+                <i class="bi bi-instagram text-white fs-3"></i><br><br>
+                <i class="bi bi-twitter text-white fs-3"></i><br><br>
+                <i class="bi bi-linkedin text-white fs-3"></i>-->
+            </div>
+            <div class="col-9 border-start border-info ps-5">
+                <h1 class="text-white"><span class="text-info fs-3">02.</span> Where I've Worked</h1><br><br>
+                <h5 class="text-secondary fs-3 pt-3">Fullstack Web Development <span class="text-info">@ Entri Elevate</span>.</h5>
+                <h6 class="text-white-50 fs-6">FEB 2023 - Present</h6><br>
+                <p class="text-white-50 fs-5"><i class="bi bi-caret-right-fill text-info"></i>&nbsp &nbsp An online intensive internship progam where domain experts teach and review code</p>
+                <p class="text-white-50 fs-5"><i class="bi bi-caret-right-fill text-info"></i>&nbsp &nbsp Write modern, performant, maintainable code for internal projects</p>
+                <p class="text-white-50 fs-5"><i class="bi bi-caret-right-fill text-info"></i>&nbsp &nbsp Work with a variety of different languages, platforms, frameworks, and content <span class="code"> management systems such as HTML, CSS, JavaScript, Bootstrap, ReactJS, NodeJS,</span>  <span class="code-2">ExpressJS, MongoDB and GitHub</span></p>
+                <p class="text-white-50 fs-5"><i class="bi bi-caret-right-fill text-info"></i>&nbsp &nbsp  Communicate with multi-disciplinary teams of engineers and designers</p>
+            </div>
+        </div>
+    </div><br><br><br><br><br>
+
+    <!--Projects Section-->
+
+    <h1 class="text-center text-white"><span class="text-info fs-3">03.</span> Some Things I've Built</h1><br><br><br>
+    <div class="container" data-aos="fade-down" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-delay="800" id="project">
+        <div class="row">
+            <div class="col-3 icons-4">
+                <!--<i class="git bi bi-github text-white fs-3"></i><br><br>
+                <i class="bi bi-facebook text-white fs-3"></i><br><br>
+                <i class="bi bi-instagram text-white fs-3"></i><br><br>
+                <i class="bi bi-twitter text-white fs-3"></i><br><br>
+                <i class="bi bi-linkedin text-white fs-3"></i>-->
+            </div>
+            <div class="col-3">
+                <div class="card bg-secondary card-1" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i>
+                        <h2 class="card-title text-white-50">E-Commerce Website</h2>
+                        <p class="card-text text-white-50">Created an E-Commerce Website of gent's dress shop using HTML and CSS.</p>
+                        <h6 class="text-white-50 card-footer">HTML, CSS</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card bg-secondary card-2" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i>
+                        <h2 class="card-title text-white-50">Tourism Landing Page</h2>
+                        <p class="card-text text-white-50">Created a tourism landing page of Kottayam using HTML and CSS.</p>
+                        <h6 class="text-white-50 card-footer">HTML, CSS</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card bg-secondary card-3" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i>
+                        <h2 class="card-title text-white-50">Facebook Login Page</h2>
+                        <p class="card-text text-white-50">Created a facebook login page that allows user to enter their details using HTML and CSS.</p>
+                        <h6 class="card-footer text-white-50">HTML, CSS</h6>
+                    </div>
+                </div>
+            </div>
+            <br>
+        </div>
+        <div class="row mt-5">
+            <div class="col-3"></div>
+            <div class="col-3">
+                <div class="card bg-secondary card-4" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i>
+                        <h2 class="card-title text-white-50">Tribute Website</h2>
+                        <p class="card-text text-white-50">Created a tribute website for A.P.J Abdul Kalam using HTML and CSS.</p>
+                        <h6 class="card-footer text-white-50">HTML, CSS</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card bg-secondary card-5" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i>
+                        <h2 class="card-title text-white-50">Restaurant Website</h2>
+                        <p class="card-text text-white-50">Created a restaurant website using HTML, CSS and Bootstrap.</p><br>
+                        <h6 class="text-white-50 card-footer">HTML, CSS, Bootstrap</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="col-3">
+                <div class="card bg-secondary card-6" style="height: 300px;">
+                    <div class="card-body">
+                        <i class="folder bi bi-folder fs-1 text-info"></i>
+                        <i class="git-1 bi bi-github fs-4 text-white-50"></i>
+                        <a href="#"><i class="arrow bi bi-box-arrow-up-right fs-4 text-white-50"></i></a>
+                        <h2 class="card-title text-white-50">Personal Portfolio</h2>
+                        <p class="card-text text-white-50">Created a personal portfolio using HTML, CSS and Bootstrap.</p><br>
+                        <h6 class="card-footer text-white-50">HTML, CSS, Bootstrap</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br>
+    
+
+    <!--Contact Information-->
+
+    
+    <div class="container" data-aos="fade-down" data-aos-duration="1000" data-aos-easing="ease-in-out" data-aos-delay="800" id="contact">
+        <div class="row">
+            <div class="col-3 icons-5">
+                <!--<i class="git bi bi-github text-white fs-3"></i><br><br>
+                <i class="bi bi-facebook text-white fs-3"></i><br><br>
+                <i class="bi bi-instagram text-white fs-3"></i><br><br>
+                <i class="bi bi-twitter text-white fs-3"></i><br><br>
+                <i class="bi bi-linkedin text-white fs-3"></i>-->
+            </div>
+            <div class="col-9">
+                <h1 class="text-white"><span class="text-info fs-3">04.</span> Contact</h1><br>
+                <!--<h1 class="contact text-secondary">Get In Touch</h1><br>-->
+                <p class="text-white-50 fs-5">If you have any questions or would like to connect, please feel free to reach out to me.<br>My inbox is always open.</p><br>
+                <div class="row">
+                    <div class="col-6">
+                        <input type="text" class="form-control" placeholder="Enter your name">
+                    </div>
+                    <div class="col-6">
+                        <input type="email" class="form-control" placeholder="Enter your email">
+                    </div><br><br><br>
+                    <div class="col-12">
+                        <input type="text" class="form-control" placeholder="Enter subject">
+                    </div><br><br><br>
+                    <div class="col-12">
+                        <textarea name="message" class="form-control" placeholder="Enter message"></textarea>
+                    </div><br><br><br><br>
+                    <div class="col-12 d-grid">
+                        <button type="button" class="btn btn-outline-info btn-lg">Connect me</button>
+                    </div>
+                </div><br><br>
+                <div>
+                <h1 class="text-white-50 text-center fs-4">Get In Touch</h1>
+                <h6 class="text-white-50 text-center">Email: roshanroy1121@gmail.com, Phone: +91 8848016934</h6>
+               </div>
+            </div>
+            <div class="col-3"></div>
+        </div>
+    </div><br><br>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+    AOS.init();
+   </script>
+
+</body>
+</html>
